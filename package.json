@@ -9,6 +9,7 @@
   "dependencies": {
     "@capacitor/screen-orientation": "^8.0.0",
     "@capacitor/status-bar": "^8.0.0",
+    "@vercel/analytics": "^2.0.1",
     "axios": "^1.6.0",
     "better-sqlite3": "^12.5.0",
     "body-parser": "^1.20.2",
